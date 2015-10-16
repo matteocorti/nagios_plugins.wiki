@@ -72,8 +72,3 @@ see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/chec
     K,kilo                     kilo
     M,mega                     mega
     G,giga                     giga
-
-## External links
-
- * [Monitoring Exchange](http://www.monitoringexchange.org/inventory/Check-Plugins/Operating-Systems/Linux/check_diskio)
- * [Nagios Exchange](http://exchange.nagios.org/directory/Plugins/Uncategorized/Operating-Systems/Linux/check_diskio/details)
