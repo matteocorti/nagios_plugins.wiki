@@ -25,12 +25,10 @@ Contact information: [matteo@corti.li](mailto:matteo@corti.li)
  * [[check_free_mem]]
  * [[check_lm_sensors]]
  * [[check_nagios_latency]]
- * [[check_netbackup]]
  * [[check_procs_multi]]
  * [[check_rbl]]
  * [[check_ssl_cert]]
  * [[check_tcptraffic]]
- * [[check_topology]]
  * [[check_updates]]
  * [[check_writable]]
 
