@@ -53,7 +53,4 @@ see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/chec
     
     Deprecated options:
        -d,--days days         minimum number of days a certificate has to be valid
-                          (see --critical and --warning)
-## External links
-
- * [Nagios Exchange](http://exchange.nagios.org/directory/Plugins/Network-Protocols/HTTP/check_ssl_cert/details)
+                             (see --critical and --warning)
