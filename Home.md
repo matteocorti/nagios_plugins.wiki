@@ -31,7 +31,3 @@ Contact information: [matteo@corti.li](mailto:matteo@corti.li)
  * [[check_tcptraffic]]
  * [[check_updates]]
  * [[check_writable]]
-
-## Developer information
- * [[Packaging]]
- * [[Quality]]
