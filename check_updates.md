@@ -41,8 +41,3 @@ see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/chec
        Seconds before plugin times out (default: 15)
      -v, --verbose
        Show details for command-line debugging (can repeat up to 3 times)
-
-## External links
-
- * [Icinga Exchange](https://exchange.icinga.org/icingaexchange/exchange/check_updates)
- * [Nagios Exchange](http://exchange.nagios.org/directory/Plugins/Uncategorized/Operating-Systems/Linux/check_updates/details)
