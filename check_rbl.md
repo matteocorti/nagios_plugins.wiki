@@ -48,10 +48,6 @@ see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/chec
      -v, --verbose
        Show details for command-line debugging (can repeat up to 3 times)
 
-## External links
-
- * [Nagios Exchange](http://exchange.nagios.org/directory/Plugins/Email-and-Groupware/check_rbl/details)
-
 ## Example
 
     $ perl check_rbl -t 60 -H nagios.org  \
