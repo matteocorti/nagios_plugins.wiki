@@ -27,7 +27,7 @@ Contact information: [matteo@corti.li](mailto:matteo@corti.li)
  * [[check_nagios_latency]]
  * [[check_procs_multi]]
  * [[check_rbl]]
- * [[check_ssl_cert]]
+ * check_ssl_cert: moved to https://github.com/matteocorti/check_ssl_cert/wiki
  * [[check_tcptraffic]]
  * [[check_updates]]
  * [[check_writable]]
