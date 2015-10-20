@@ -6,7 +6,6 @@ Contact information: [matteo@corti.li](mailto:matteo@corti.li)
 
  * 2015-08-28: [[check_updates]] version 1.6.12
  * 2015-06-03: [[check_diskio]] version 3.2.8
- * 2015-04-07: [[check_ssl_cert]] version 1.17.1
  * 2015-03-15: [[check_free_mem]] version 1.1.1
  * 2015-02-01: [[check_rbl]] version 1.3.7
  * 2013-07-15: [[check_updates]] version 1.6.5
