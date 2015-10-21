@@ -12,7 +12,7 @@ Contact information: [matteo@corti.li](mailto:matteo@corti.li)
  * [[check_lm_sensors]]
  * [[check_nagios_latency]]
  * [[check_procs_multi]]
- * [[check_rbl]]
+ * check_rbl: moved to https://github.com/matteocorti/check_rbl/wiki
  * check_ssl_cert: moved to https://github.com/matteocorti/check_ssl_cert/wiki
  * [[check_tcptraffic]]
  * check_updates: moved to https://github.com/matteocorti/check_updates/wiki
