@@ -5,7 +5,7 @@ Contact information: [matteo@corti.li](mailto:matteo@corti.li)
 ## Plugins
 
  * check_bandwidth: moved to https://github.com/matteocorti/check_bandwidth/wiki
- * [[check_connections]]
+ * check_connections: moved to https://github.com/matteocorti/check_connections/wiki
  * [[check_dir]]
  * [[check_diskio]]
  * [[check_free_mem]]
