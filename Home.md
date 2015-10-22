@@ -17,5 +17,5 @@ Each plugin was moved to an own repository:
  * check_rbl: https://github.com/matteocorti/check_rbl/wiki
  * check_ssl_cert: https://github.com/matteocorti/check_ssl_cert/wiki
  * check_tcptraffic: https://github.com/matteocorti/check_tcptraffic/wiki
- * check_updates: moved to https://github.com/matteocorti/check_updates/wiki
+ * check_updates: https://github.com/matteocorti/check_updates/wiki
  * check_writable: https://github.com/matteocorti/check_writable/wiki
